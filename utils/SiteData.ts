@@ -11,7 +11,7 @@ export const skillGroups = [
   },
   {
     title: "Learning platforms",
-    items: ["Canvas (admin)", "Moodle (admin)", "Canvas Studio", "H5P", "ThingLink", "Peppi"],
+    items: ["Canvas (admin)", "Moodle (admin)", "Canvas Studio", "Lectora", "H5P", "ThingLink", "Peppi"],
   },
   {
     title: "Programming and web",
@@ -23,7 +23,7 @@ export const skillGroups = [
   },
   {
     title: "Digital pedagogy",
-    items: ["Course design", "Accessibility", "Quality assurance", "Training and webinars", "Teacher support", "Onboarding"],
+    items: ["Course design", "Technical drawings", "Accessibility", "Quality assurance", "Training and webinars", "Teacher support", "Onboarding"],
   },
   {
     title: "IT support and tools",
