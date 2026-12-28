@@ -4,6 +4,10 @@ export const anchors = [
     text: "About",
   },
   {
+    href: "/#Materials",
+    text: "Materials",
+  },
+  {
     href: "/#Projects",
     text: "Work",
   },
